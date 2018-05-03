@@ -1,0 +1,10 @@
+Welcome to the WEB-2.O wiki!    
+  Keeping It Clean: Coding Standards That Matter:
+- Commenting standards
+- Formatting
+- Naming conventions
+- Portability
+- Linters
+- Reusability
+- Modular
+- Using CI tools
